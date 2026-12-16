@@ -296,3 +296,12 @@ footer{background:var(--dark);color:#d7e0d4;padding:1.6rem 0;font-size:.93rem}.f
 .sent-note{display:none}
 .sent-note:target{display:block;margin:0 0 .4rem;padding:.85rem 1.05rem;border-radius:12px;background:#e6f3dd;border:1px solid #bcd9ab;color:#1f5c2e;font-weight:800;grid-column:1/-1}
 .quote-form legend{background:#fff;line-height:1.25;padding:0 .35rem}
+.hero-media{position:relative}
+.hero-media-link{display:block;position:relative;text-decoration:none;color:inherit;border-radius:inherit}
+.hero-media-link img{display:block}
+.hero-media-link:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.hero-media-cta{position:absolute;left:.8rem;bottom:.8rem;display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .8rem .45rem .55rem;border-radius:99px;border:1px solid #8fb87f;background:#101a15e6;color:#f2ffda;font-size:.88rem;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.hero-media-play{flex:none;width:1.3rem;aspect-ratio:1;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.hero-media-play:before{content:"";width:32%;height:40%;margin-left:8%;background:#142117;clip-path:polygon(0 0,100% 50%,0 100%)}
+.hero-media-link:hover .hero-media-cta,.hero-media-link:focus-visible .hero-media-cta{background:#1c3524;border-color:var(--green);color:#fff}
+@media(max-width:550px){.hero-media-cta{left:.6rem;bottom:.6rem;font-size:.82rem;padding:.38rem .7rem .38rem .45rem}}
