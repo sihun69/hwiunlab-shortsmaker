@@ -86,7 +86,6 @@ footer{background:var(--dark);color:#d7e0d4;padding:1.6rem 0;font-size:.93rem}.f
 .paper-ready .screen-fallback{visibility:hidden}
 .screen-open{position:absolute;inset:auto 1rem 1rem auto;display:grid;place-items:center;width:44px;height:44px;background:#142117ed;color:#e7ffad;border:1px solid #e2f2be;border-radius:50%;box-shadow:0 3px 18px #172e1b38}
 .reading-card .preview-copy{text-decoration:none;color:inherit}
-.reading-card .preview-copy::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .reading-card:focus-within{outline:3px solid #568a34;outline-offset:5px}
 .reading-card .preview-copy:focus-visible{outline:none}
 .reading-group .proof-kind{margin-bottom:.72rem}
