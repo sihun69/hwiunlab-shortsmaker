@@ -191,3 +191,22 @@ footer{background:var(--dark);color:#d7e0d4;padding:1.6rem 0;font-size:.93rem}.f
 .short-spread-sample-link{margin-top:.45rem}
 @media(max-width:1020px){.short-spread-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:590px){.short-spread-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Every published link of the Semperis set sits in one compact index. */
+.short-index{margin-top:clamp(1.1rem,2.4vw,1.7rem);padding:clamp(.9rem,2.2vw,1.5rem) clamp(1rem,2.6vw,1.7rem);background:#f7faf4;border:1px solid #cfdccb;border-radius:18px}
+.short-index h3{font-size:clamp(1.02rem,1.7vw,1.22rem)}
+.short-index>p{margin-top:.32rem;color:var(--muted);font-size:.94rem}
+.short-index-rows{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.62rem}
+.short-index-rows li{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.35fr);gap:.35rem .9rem;align-items:center;padding-top:.62rem;border-top:1px solid #dbe5d7}
+.short-index-rows li:first-child{padding-top:0;border-top:0}
+.short-index-title{margin:0;font-size:.95rem;font-weight:750;letter-spacing:-.022em;line-height:1.4}
+.short-index-title b{display:inline-block;margin-right:.4rem;color:#2c5c34;font-size:.85rem;letter-spacing:0}
+.short-index-links{display:flex;flex-wrap:wrap;gap:.3rem;margin:0}
+.short-index-links a{padding:.2rem .6rem;border:1px solid #c8dbc2;border-radius:99px;background:#fff;color:#28553a;font-size:.87rem;font-weight:750;text-decoration:none}
+.short-index-links a:hover{background:#e8f3e1;border-color:#7ba372}
+@media(max-width:700px){.short-index-rows li{grid-template-columns:1fr}}
+
+/* The longform distribution panel keeps seven equal cards, each a real post. */
+.social-grid.social-grid-seven{grid-template-columns:repeat(7,minmax(0,1fr));max-width:unset}
+@media(max-width:920px){.social-grid.social-grid-seven{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.social-grid.social-grid-seven{grid-template-columns:repeat(3,minmax(0,1fr))}}
