@@ -254,3 +254,6 @@ footer{background:var(--dark);color:#d7e0d4;padding:1.6rem 0;font-size:.93rem}.f
 }
 .consult-channel h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .38rem}
 .consult-phone{white-space:nowrap}
+
+/* The sample page puts the three shorts right under the intro text. */
+#shorts .proof-shorts{margin-top:1.3rem}
