@@ -214,6 +214,8 @@ footer{background:var(--dark);color:#d7e0d4;padding:1.6rem 0;font-size:.93rem}.f
 /* Sample page: one source turned into videos, seven channels, an article and a blog post. */
 .sample-set{margin:1.15rem 0 0}
 .sample-set li{background:#20301f;border-color:#3d5439;color:#dcf0cb}
+.set-summary{margin-top:1.05rem}
+.set-summary li{background:#fff;border-color:#c9d9c3;color:#2c4a33}
 .sample-long{max-width:58rem;margin-top:1.4rem}
 .flow-steps{list-style:none;margin:1.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
 .flow-steps li{padding:1.1rem 1.05rem;background:#fff;border:1px solid #d6e2d2;border-radius:16px}
